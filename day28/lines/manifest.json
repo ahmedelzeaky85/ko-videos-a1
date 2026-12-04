@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ko-a1-day28-s01",
+   "ko": "여행을 좋아해요.",
+   "ar": "بحب السفر",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ko-a1-day28-s02",
+   "ko": "비행기 표를 샀어요.",
+   "ar": "اشتريت تذكرة طيارة",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ko-a1-day28-s03",
+   "ko": "호텔을 예약했어요.",
+   "ar": "حجزت فندق",
+   "bytes": 15168
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ko-a1-day28-s04",
+   "ko": "몇 시에 출발해요?",
+   "ar": "الطيارة بتقوم كام؟",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ko-a1-day28-s05",
+   "ko": "여권을 보여 주세요.",
+   "ar": "الجواز من فضلك",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ko-a1-day28-s06",
+   "ko": "짐이 어디예요?",
+   "ar": "الشنطة فين؟",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ko-a1-day28-s07",
+   "ko": "사진을 많이 찍었어요.",
+   "ar": "صورت صور كتير",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ko-a1-day28-s08",
+   "ko": "바다가 예뻐요.",
+   "ar": "البحر حلو",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ko-a1-day28-s09",
+   "ko": "여행이 즐거웠어요.",
+   "ar": "السفرة كانت حلوة",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ko-a1-day28-s10",
+   "ko": "또 가고 싶어요.",
+   "ar": "عايز أروح تاني",
+   "bytes": 12864
+  }
+ ]
+}
