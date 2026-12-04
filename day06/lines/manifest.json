@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ko-a1-day06-s01",
+   "ko": "안녕하세요! 처음 뵙겠습니다.",
+   "ar": "أهلاً! أول مرة نتقابل",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ko-a1-day06-s02",
+   "ko": "안녕하세요! 저는 사라예요.",
+   "ar": "أهلاً! أنا سارة",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ko-a1-day06-s03",
+   "ko": "저는 아흐메드예요. 만나서 반가워요.",
+   "ar": "أنا أحمد. تشرفت بمعرفتك",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ko-a1-day06-s04",
+   "ko": "저도 반가워요. 어느 나라 사람이에요?",
+   "ar": "وأنا كمان. إنت من أي بلد؟",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ko-a1-day06-s05",
+   "ko": "저는 이집트 사람이에요.",
+   "ar": "أنا مصري",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ko-a1-day06-s06",
+   "ko": "아, 카이로에 살아요?",
+   "ar": "آه، ساكن في القاهرة؟",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ko-a1-day06-s07",
+   "ko": "네, 카이로에 살아요. 사라는 어디에 살아요?",
+   "ar": "أيوه، ساكن في القاهرة. وإنتي ساكنة فين؟",
+   "bytes": 32448
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ko-a1-day06-s08",
+   "ko": "저는 서울에 살아요.",
+   "ar": "أنا ساكنة في سيول",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ko-a1-day06-s09",
+   "ko": "서울이 정말 좋아요.",
+   "ar": "سيول حلوة جداً",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ko-a1-day06-s10",
+   "ko": "한국어를 오래 배웠어요?",
+   "ar": "اتعلمت كوري مدة طويلة؟",
+   "bytes": 19968
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "ko-a1-day06-s11",
+   "ko": "아니요, 조금 배웠어요.",
+   "ar": "لأ، اتعلمت شوية",
+   "bytes": 17664
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "ko-a1-day06-s12",
+   "ko": "한국어 잘하시네요!",
+   "ar": "إنت بتتكلم كوري كويس!",
+   "bytes": 18048
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "ko-a1-day06-s13",
+   "ko": "감사합니다. 아직 많이 어려워요.",
+   "ar": "شكراً. لسه صعب عليّ كتير",
+   "bytes": 26688
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "ko-a1-day06-s14",
+   "ko": "괜찮아요. 천천히 하면 돼요.",
+   "ar": "مفيش مشكلة. على مهلك",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "ko-a1-day06-s15",
+   "ko": "무슨 일을 하세요?",
+   "ar": "بتعملي إيه في الشغل؟",
+   "bytes": 13824
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "ko-a1-day06-s16",
+   "ko": "저는 학생이에요. 대학교에 다녀요.",
+   "ar": "أنا طالبة. بروح الجامعة",
+   "bytes": 26112
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "ko-a1-day06-s17",
+   "ko": "아, 그렇군요. 저는 회사원이에요.",
+   "ar": "آه، تمام. أنا موظف",
+   "bytes": 30144
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "ko-a1-day06-s18",
+   "ko": "오늘 만나서 정말 좋았어요.",
+   "ar": "النهارده كنت مبسوطة إني قابلتك",
+   "bytes": 18624
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "ko-a1-day06-s19",
+   "ko": "저도요. 또 만나요!",
+   "ar": "وأنا كمان. نتقابل تاني!",
+   "bytes": 19392
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "ko-a1-day06-s20",
+   "ko": "네, 안녕히 가세요!",
+   "ar": "أيوه، مع السلامة!",
+   "bytes": 14208
+  }
+ ]
+}
