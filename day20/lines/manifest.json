@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "ko-a1-day20-s01",
+   "ko": "저는 학생이에요.",
+   "ar": "أنا طالب",
+   "bytes": 14208
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "ko-a1-day20-s02",
+   "ko": "대학교에 다녀요.",
+   "ar": "بروح الجامعة",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "ko-a1-day20-s03",
+   "ko": "한국어를 공부해요.",
+   "ar": "بذاكر كوري",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "ko-a1-day20-s04",
+   "ko": "선생님이 친절해요.",
+   "ar": "المدرس لطيف",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "ko-a1-day20-s05",
+   "ko": "숙제가 많아요.",
+   "ar": "الواجب كتير",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "ko-a1-day20-s06",
+   "ko": "시험이 어려워요.",
+   "ar": "الامتحان صعب",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "ko-a1-day20-s07",
+   "ko": "저는 회사원이에요.",
+   "ar": "أنا موظف",
+   "bytes": 12672
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "ko-a1-day20-s08",
+   "ko": "회사가 집에서 가까워요.",
+   "ar": "الشغل قريب من البيت",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "ko-a1-day20-s09",
+   "ko": "일이 바빠요.",
+   "ar": "الشغل مشغول",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "ko-a1-day20-s10",
+   "ko": "내일 회의가 있어요.",
+   "ar": "عندي اجتماع بكرة",
+   "bytes": 18048
+  }
+ ]
+}
