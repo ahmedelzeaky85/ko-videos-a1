@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ko-a1-day13-s01",
+   "ko": "화장실이 어디예요?",
+   "ar": "الحمام فين؟",
+   "bytes": 16512
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ko-a1-day13-s02",
+   "ko": "은행이 어디에 있어요?",
+   "ar": "البنك فين؟",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ko-a1-day13-s03",
+   "ko": "왼쪽으로 가세요.",
+   "ar": "خد شمال",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ko-a1-day13-s04",
+   "ko": "오른쪽으로 가세요.",
+   "ar": "خد يمين",
+   "bytes": 12672
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ko-a1-day13-s05",
+   "ko": "쭉 가세요.",
+   "ar": "كمّل على طول",
+   "bytes": 10368
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ko-a1-day13-s06",
+   "ko": "여기에서 가까워요?",
+   "ar": "قريب من هنا؟",
+   "bytes": 15744
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ko-a1-day13-s07",
+   "ko": "좀 멀어요.",
+   "ar": "بعيد شوية",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ko-a1-day13-s08",
+   "ko": "지하철역은 저기예요.",
+   "ar": "محطة المترو هناك",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ko-a1-day13-s09",
+   "ko": "지도로 보여 주세요.",
+   "ar": "وريني على الخريطة",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ko-a1-day13-s10",
+   "ko": "길을 잃었어요.",
+   "ar": "أنا تايه",
+   "bytes": 21312
+  }
+ ]
+}

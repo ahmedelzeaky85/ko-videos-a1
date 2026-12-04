@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ko-a1-day12-s01",
+   "ko": "어서 오세요. 뭐 찾으세요?",
+   "ar": "أهلاً بيك. بتدور على إيه؟",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ko-a1-day12-s02",
+   "ko": "이 가방 얼마예요?",
+   "ar": "الشنطة دي بكام؟",
+   "bytes": 13248
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ko-a1-day12-s03",
+   "ko": "이건 삼만 원이에요.",
+   "ar": "دي بتلاتين ألف وون",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ko-a1-day12-s04",
+   "ko": "조금 비싸요. 다른 색도 있어요?",
+   "ar": "غالية شوية. في لون تاني؟",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ko-a1-day12-s05",
+   "ko": "네, 검은색하고 갈색이 있어요.",
+   "ar": "أيوه، في أسود وبني",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ko-a1-day12-s06",
+   "ko": "검은색으로 보여 주세요.",
+   "ar": "وريني الأسود",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ko-a1-day12-s07",
+   "ko": "여기 있어요. 아주 좋아요.",
+   "ar": "اتفضل. دي حلوة جداً",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ko-a1-day12-s08",
+   "ko": "크기가 좀 커요. 작은 거 있어요?",
+   "ar": "المقاس كبير شوية. في أصغر؟",
+   "bytes": 29568
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ko-a1-day12-s09",
+   "ko": "네, 이건 작아요.",
+   "ar": "أيوه، دي أصغر",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ko-a1-day12-s10",
+   "ko": "이거 좋네요. 얼마예요?",
+   "ar": "دي حلوة. بكام؟",
+   "bytes": 17088
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "ko-a1-day12-s11",
+   "ko": "이건 이만 오천 원이에요.",
+   "ar": "دي بخمسة وعشرين ألف وون",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "ko-a1-day12-s12",
+   "ko": "카드로 계산할 수 있어요?",
+   "ar": "ينفع أدفع بالكارت؟",
+   "bytes": 16512
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "ko-a1-day12-s13",
+   "ko": "네, 됩니다.",
+   "ar": "أيوه، ينفع",
+   "bytes": 12288
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "ko-a1-day12-s14",
+   "ko": "그럼 이거 주세요.",
+   "ar": "طيب هاخد دي",
+   "bytes": 14208
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "ko-a1-day12-s15",
+   "ko": "봉투에 넣어 드릴까요?",
+   "ar": "أحطها في كيس؟",
+   "bytes": 14592
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "ko-a1-day12-s16",
+   "ko": "네, 부탁해요.",
+   "ar": "أيوه، من فضلك",
+   "bytes": 13632
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "ko-a1-day12-s17",
+   "ko": "영수증 여기 있습니다.",
+   "ar": "الإيصال اتفضل",
+   "bytes": 14592
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "ko-a1-day12-s18",
+   "ko": "감사합니다. 좋은 하루 보내세요.",
+   "ar": "شكراً. يوم سعيد",
+   "bytes": 21888
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "ko-a1-day12-s19",
+   "ko": "감사합니다. 또 오세요!",
+   "ar": "شكراً. تعالى تاني!",
+   "bytes": 19008
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "ko-a1-day12-s20",
+   "ko": "네, 안녕히 계세요!",
+   "ar": "أيوه، مع السلامة!",
+   "bytes": 18432
+  }
+ ]
+}
