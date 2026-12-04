@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ko-a1-day14-s01",
+   "ko": "버스를 타요.",
+   "ar": "بركب الأتوبيس",
+   "bytes": 11328
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ko-a1-day14-s02",
+   "ko": "지하철이 빨라요.",
+   "ar": "المترو أسرع",
+   "bytes": 16512
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ko-a1-day14-s03",
+   "ko": "택시를 불러 주세요.",
+   "ar": "نادي لي تاكسي",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ko-a1-day14-s04",
+   "ko": "공항에 가 주세요.",
+   "ar": "وديني المطار",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ko-a1-day14-s05",
+   "ko": "여기서 내려 주세요.",
+   "ar": "نزلني هنا",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ko-a1-day14-s06",
+   "ko": "표 두 장 주세요.",
+   "ar": "إديني تذكرتين",
+   "bytes": 11904
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ko-a1-day14-s07",
+   "ko": "표가 얼마예요?",
+   "ar": "التذكرة بكام؟",
+   "bytes": 13632
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ko-a1-day14-s08",
+   "ko": "다음 역이 뭐예요?",
+   "ar": "المحطة الجاية إيه؟",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ko-a1-day14-s09",
+   "ko": "버스가 늦어요.",
+   "ar": "الأتوبيس متأخر",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ko-a1-day14-s10",
+   "ko": "걸어서 가요.",
+   "ar": "بروح ماشي",
+   "bytes": 14784
+  }
+ ]
+}
