@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ko-a1-day26-s01",
+   "ko": "어제 뭐 했어요?",
+   "ar": "عملت إيه إمبارح؟",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ko-a1-day26-s02",
+   "ko": "친구를 만났어요.",
+   "ar": "قابلت صاحبي",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ko-a1-day26-s03",
+   "ko": "영화를 봤어요.",
+   "ar": "شفت فيلم",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ko-a1-day26-s04",
+   "ko": "밥을 먹었어요.",
+   "ar": "أكلت",
+   "bytes": 54528
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ko-a1-day26-s05",
+   "ko": "집에 있었어요.",
+   "ar": "كنت في البيت",
+   "bytes": 9984
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ko-a1-day26-s06",
+   "ko": "한국어를 공부했어요.",
+   "ar": "ذاكرت كوري",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ko-a1-day26-s07",
+   "ko": "많이 걸었어요.",
+   "ar": "مشيت كتير",
+   "bytes": 10944
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ko-a1-day26-s08",
+   "ko": "재미있었어요.",
+   "ar": "كان ممتع",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ko-a1-day26-s09",
+   "ko": "피곤했어요.",
+   "ar": "كنت تعبان",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ko-a1-day26-s10",
+   "ko": "잘 잤어요.",
+   "ar": "نمت كويس",
+   "bytes": 10368
+  }
+ ]
+}

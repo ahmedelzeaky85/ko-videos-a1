@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ko-a1-day27-s01",
+   "ko": "내일 뭐 할 거예요?",
+   "ar": "هتعمل إيه بكرة؟",
+   "bytes": 16512
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ko-a1-day27-s02",
+   "ko": "친구를 만날 거예요.",
+   "ar": "هقابل صاحبي",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ko-a1-day27-s03",
+   "ko": "여행을 갈 거예요.",
+   "ar": "هسافر",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ko-a1-day27-s04",
+   "ko": "한국에 가고 싶어요.",
+   "ar": "عايز أروح كوريا",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ko-a1-day27-s05",
+   "ko": "같이 갈래요?",
+   "ar": "تحب تيجي معايا؟",
+   "bytes": 9984
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ko-a1-day27-s06",
+   "ko": "다음 주에 시험이 있어요.",
+   "ar": "عندي امتحان الأسبوع الجاي",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ko-a1-day27-s07",
+   "ko": "주말에 쉴 거예요.",
+   "ar": "هرتاح في الويك إند",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ko-a1-day27-s08",
+   "ko": "저녁에 전화할게요.",
+   "ar": "هكلمك بالليل",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ko-a1-day27-s09",
+   "ko": "나중에 결정해요.",
+   "ar": "هقرر بعدين",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ko-a1-day27-s10",
+   "ko": "꼭 갈게요.",
+   "ar": "هروح أكيد",
+   "bytes": 11328
+  }
+ ]
+}
