@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ko-a1-day18-s01",
+   "ko": "주말에 뭐 할 거예요?",
+   "ar": "هتعمل إيه في الويك إند؟",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ko-a1-day18-s02",
+   "ko": "아직 몰라요. 집에서 쉴 거예요.",
+   "ar": "لسه مش عارفة. هرتاح في البيت",
+   "bytes": 24768
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ko-a1-day18-s03",
+   "ko": "같이 영화 보러 갈래요?",
+   "ar": "تحبي نروح نتفرج على فيلم مع بعض؟",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ko-a1-day18-s04",
+   "ko": "좋아요! 무슨 영화 볼까요?",
+   "ar": "حلو! نتفرج على أنهي فيلم؟",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ko-a1-day18-s05",
+   "ko": "새로 나온 한국 영화가 재미있어요.",
+   "ar": "في فيلم كوري جديد حلو",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ko-a1-day18-s06",
+   "ko": "언제 볼까요?",
+   "ar": "نتفرج إمتى؟",
+   "bytes": 10752
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ko-a1-day18-s07",
+   "ko": "토요일 오후는 어때요?",
+   "ar": "السبت بعد الضهر إيه رأيك؟",
+   "bytes": 16512
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ko-a1-day18-s08",
+   "ko": "토요일 오후에 시간이 있어요.",
+   "ar": "عندي وقت السبت بعد الضهر",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ko-a1-day18-s09",
+   "ko": "그럼 두 시에 만나요.",
+   "ar": "طيب نتقابل الساعة اتنين",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ko-a1-day18-s10",
+   "ko": "어디에서 만나요?",
+   "ar": "نتقابل فين؟",
+   "bytes": 14208
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "ko-a1-day18-s11",
+   "ko": "역 앞에서 만나요.",
+   "ar": "نتقابل قدام المحطة",
+   "bytes": 13824
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "ko-a1-day18-s12",
+   "ko": "좋아요. 영화관이 가까워요?",
+   "ar": "حلو. السينما قريبة؟",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "ko-a1-day18-s13",
+   "ko": "네, 걸어서 오 분이에요.",
+   "ar": "أيوه، خمس دقايق مشي",
+   "bytes": 21504
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "ko-a1-day18-s14",
+   "ko": "영화 보고 저녁도 먹어요.",
+   "ar": "بعد الفيلم نتعشى كمان",
+   "bytes": 19584
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "ko-a1-day18-s15",
+   "ko": "좋아요. 무슨 음식 좋아해요?",
+   "ar": "حلو. بتحبي أكل إيه؟",
+   "bytes": 24384
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "ko-a1-day18-s16",
+   "ko": "저는 한국 음식을 좋아해요.",
+   "ar": "بحب الأكل الكوري",
+   "bytes": 19968
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "ko-a1-day18-s17",
+   "ko": "그럼 같이 국수 먹어요.",
+   "ar": "طيب ناكل نودلز مع بعض",
+   "bytes": 17664
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "ko-a1-day18-s18",
+   "ko": "좋아요. 토요일에 만나요!",
+   "ar": "حلو. نتقابل السبت!",
+   "bytes": 18624
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "ko-a1-day18-s19",
+   "ko": "네, 늦지 마세요!",
+   "ar": "أيوه، متتأخريش!",
+   "bytes": 15168
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "ko-a1-day18-s20",
+   "ko": "네, 안녕히 가세요!",
+   "ar": "أيوه، مع السلامة!",
+   "bytes": 14784
+  }
+ ]
+}
