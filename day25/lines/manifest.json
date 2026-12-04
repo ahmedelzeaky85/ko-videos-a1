@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ko-a1-day25-s01",
+   "ko": "물 좀 주세요.",
+   "ar": "مية من فضلك",
+   "bytes": 12672
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ko-a1-day25-s02",
+   "ko": "도와주세요.",
+   "ar": "ساعدني",
+   "bytes": 10752
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ko-a1-day25-s03",
+   "ko": "잠깐만 기다려 주세요.",
+   "ar": "استنى لحظة",
+   "bytes": 15168
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ko-a1-day25-s04",
+   "ko": "다시 한번 말해 주세요.",
+   "ar": "قول تاني من فضلك",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ko-a1-day25-s05",
+   "ko": "천천히 말해 주세요.",
+   "ar": "اتكلم بالراحة",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ko-a1-day25-s06",
+   "ko": "사진 좀 찍어 주세요.",
+   "ar": "صوّرني من فضلك",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ko-a1-day25-s07",
+   "ko": "문을 열어 주시겠어요?",
+   "ar": "ممكن تفتح الباب؟",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ko-a1-day25-s08",
+   "ko": "들어와도 돼요?",
+   "ar": "ينفع أدخل؟",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ko-a1-day25-s09",
+   "ko": "앉아도 돼요?",
+   "ar": "ينفع أقعد؟",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ko-a1-day25-s10",
+   "ko": "실례합니다.",
+   "ar": "لو سمحت",
+   "bytes": 10944
+  }
+ ]
+}
