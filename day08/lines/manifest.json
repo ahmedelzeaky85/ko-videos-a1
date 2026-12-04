@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ko-a1-day08-s01",
+   "ko": "지금 몇 시예요?",
+   "ar": "الساعة كام دلوقتي؟",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ko-a1-day08-s02",
+   "ko": "지금 여덟 시예요.",
+   "ar": "الساعة تمانية دلوقتي",
+   "bytes": 14592
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ko-a1-day08-s03",
+   "ko": "세 시 삼십 분이에요.",
+   "ar": "الساعة تلاتة وتلت",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ko-a1-day08-s04",
+   "ko": "아홉 시 십 분이에요.",
+   "ar": "الساعة تسعة وعشرة",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ko-a1-day08-s05",
+   "ko": "일곱 시에 일어나요.",
+   "ar": "بصحى الساعة سبعة",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ko-a1-day08-s06",
+   "ko": "여덟 시에 회사에 가요.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ko-a1-day08-s07",
+   "ko": "열두 시에 점심을 먹어요.",
+   "ar": "بتغدى الساعة اتناشر",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ko-a1-day08-s08",
+   "ko": "회의는 몇 시에 시작해요?",
+   "ar": "الاجتماع بيبدأ الساعة كام؟",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ko-a1-day08-s09",
+   "ko": "지금 너무 늦었어요.",
+   "ar": "الوقت متأخر أوي دلوقتي",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ko-a1-day08-s10",
+   "ko": "밤 열한 시에 자요.",
+   "ar": "بنام الساعة حداشر بالليل",
+   "bytes": 15744
+  }
+ ]
+}

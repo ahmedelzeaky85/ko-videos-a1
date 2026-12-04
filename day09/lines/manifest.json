@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ko-a1-day09-s01",
+   "ko": "물을 마시고 싶어요.",
+   "ar": "عايز أشرب مية",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ko-a1-day09-s02",
+   "ko": "저는 차 마시는 걸 좋아해요.",
+   "ar": "بحب أشرب شاي",
+   "bytes": 18432
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ko-a1-day09-s03",
+   "ko": "아침 먹었어요?",
+   "ar": "فطرت؟",
+   "bytes": 10752
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ko-a1-day09-s04",
+   "ko": "저는 밥하고 닭고기를 먹어요.",
+   "ar": "باكل رز وفراخ",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ko-a1-day09-s05",
+   "ko": "저는 돼지고기를 안 먹어요.",
+   "ar": "مباكلش لحم خنزير",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ko-a1-day09-s06",
+   "ko": "이거 아주 맛있어요.",
+   "ar": "ده طعمه حلو أوي",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ko-a1-day09-s07",
+   "ko": "커피 한 잔 주세요.",
+   "ar": "عايز كوباية قهوة",
+   "bytes": 16512
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ko-a1-day09-s08",
+   "ko": "뭐 먹고 싶어요?",
+   "ar": "عايز تاكل إيه؟",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ko-a1-day09-s09",
+   "ko": "배고파요.",
+   "ar": "أنا جعان",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ko-a1-day09-s10",
+   "ko": "목말라요.",
+   "ar": "أنا عطشان",
+   "bytes": 10752
+  }
+ ]
+}
