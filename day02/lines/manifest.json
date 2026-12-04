@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ko-a1-day02-s01",
+   "ko": "저는 아흐메드예요.",
+   "ar": "أنا أحمد",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ko-a1-day02-s02",
+   "ko": "저는 이집트 사람이에요.",
+   "ar": "أنا مصري",
+   "bytes": 10944
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ko-a1-day02-s03",
+   "ko": "어느 나라 사람이에요?",
+   "ar": "إنت من أي بلد؟",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ko-a1-day02-s04",
+   "ko": "저는 카이로에 살아요.",
+   "ar": "أنا ساكن في القاهرة",
+   "bytes": 12672
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ko-a1-day02-s05",
+   "ko": "스물여섯 살이에요.",
+   "ar": "عندي ستة وعشرين سنة",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ko-a1-day02-s06",
+   "ko": "나이가 어떻게 되세요?",
+   "ar": "عندك كام سنة؟",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ko-a1-day02-s07",
+   "ko": "저는 아랍어를 해요.",
+   "ar": "بتكلم عربي",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ko-a1-day02-s08",
+   "ko": "한국어를 배워요.",
+   "ar": "بتعلم كوري",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ko-a1-day02-s09",
+   "ko": "영어를 할 수 있어요?",
+   "ar": "تعرف تتكلم إنجليزي؟",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ko-a1-day02-s10",
+   "ko": "조금 해요.",
+   "ar": "شوية",
+   "bytes": 12864
+  }
+ ]
+}
