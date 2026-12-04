@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ko-a1-day04-s01",
+   "ko": "고양이 두 마리가 있어요.",
+   "ar": "عندي قطتين",
+   "bytes": 18624
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ko-a1-day04-s02",
+   "ko": "이거 오천 원이에요.",
+   "ar": "ده بخمسة آلاف وون",
+   "bytes": 25152
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ko-a1-day04-s03",
+   "ko": "이거 얼마예요?",
+   "ar": "ده بكام؟",
+   "bytes": 10368
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ko-a1-day04-s04",
+   "ko": "지금 열 시예요.",
+   "ar": "الساعة عشرة دلوقتي",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ko-a1-day04-s05",
+   "ko": "제 번호는 일 삼 오예요.",
+   "ar": "رقمي واحد تلاتة خمسة",
+   "bytes": 27648
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ko-a1-day04-s06",
+   "ko": "책 세 권을 주세요.",
+   "ar": "إديني تلات كتب",
+   "bytes": 17472
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ko-a1-day04-s07",
+   "ko": "여기 학생이 스무 명 있어요.",
+   "ar": "هنا عشرين طالب",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ko-a1-day04-s08",
+   "ko": "너무 비싸요.",
+   "ar": "غالي أوي",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ko-a1-day04-s09",
+   "ko": "만 원이 있어요.",
+   "ar": "معايا عشرة آلاف وون",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ko-a1-day04-s10",
+   "ko": "열 개 주세요.",
+   "ar": "إديني عشرة",
+   "bytes": 11328
+  }
+ ]
+}
