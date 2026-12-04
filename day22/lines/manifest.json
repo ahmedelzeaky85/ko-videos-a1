@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ko-a1-day22-s01",
+   "ko": "머리가 아파요.",
+   "ar": "عندي صداع",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ko-a1-day22-s02",
+   "ko": "배가 아파요.",
+   "ar": "بطني بتوجعني",
+   "bytes": 9408
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ko-a1-day22-s03",
+   "ko": "열이 있어요.",
+   "ar": "عندي سخونية",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ko-a1-day22-s04",
+   "ko": "감기에 걸렸어요.",
+   "ar": "جالي برد",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ko-a1-day22-s05",
+   "ko": "병원에 가야 해요.",
+   "ar": "لازم أروح الدكتور",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ko-a1-day22-s06",
+   "ko": "약국이 어디예요?",
+   "ar": "الصيدلية فين؟",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ko-a1-day22-s07",
+   "ko": "이 약을 드세요.",
+   "ar": "خد الدوا ده",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ko-a1-day22-s08",
+   "ko": "많이 쉬세요.",
+   "ar": "ارتاح كتير",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ko-a1-day22-s09",
+   "ko": "괜찮아요?",
+   "ar": "إنت كويس؟",
+   "bytes": 9984
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ko-a1-day22-s10",
+   "ko": "빨리 나으세요!",
+   "ar": "ألف سلامة",
+   "bytes": 10752
+  }
+ ]
+}

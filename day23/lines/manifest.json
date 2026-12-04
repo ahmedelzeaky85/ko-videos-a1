@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ko-a1-day23-s01",
+   "ko": "기분이 좋아요.",
+   "ar": "مبسوط",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ko-a1-day23-s02",
+   "ko": "오늘 좀 피곤해요.",
+   "ar": "أنا تعبان شوية النهارده",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ko-a1-day23-s03",
+   "ko": "너무 슬퍼요.",
+   "ar": "حزين أوي",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ko-a1-day23-s04",
+   "ko": "저는 행복해요.",
+   "ar": "أنا سعيد",
+   "bytes": 10944
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ko-a1-day23-s05",
+   "ko": "무서워요.",
+   "ar": "خايف",
+   "bytes": 10944
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ko-a1-day23-s06",
+   "ko": "재미있어요.",
+   "ar": "ممتع",
+   "bytes": 9984
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ko-a1-day23-s07",
+   "ko": "심심해요.",
+   "ar": "زهقان",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ko-a1-day23-s08",
+   "ko": "화가 났어요.",
+   "ar": "أنا متضايق",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ko-a1-day23-s09",
+   "ko": "걱정하지 마세요.",
+   "ar": "متقلقش",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ko-a1-day23-s10",
+   "ko": "정말 기뻐요.",
+   "ar": "أنا فرحان جداً",
+   "bytes": 14592
+  }
+ ]
+}
